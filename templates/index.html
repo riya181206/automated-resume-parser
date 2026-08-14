@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Automated Resume Parser</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📄 Automated Resume Parser</h1>
+
+        <p class="subtitle">
+            Upload your resume and extract important information automatically.
+        </p>
+
+
+        <form action="/upload"
+              method="POST"
+              enctype="multipart/form-data">
+
+            <div class="upload-box">
+
+                <input
+                    type="file"
+                    name="resume"
+                    accept=".pdf,.docx"
+                    required
+                >
+
+                <p>
+                    Supported formats: PDF and DOCX
+                </p>
+
+            </div>
+
+
+            <button type="submit">
+                Parse Resume
+            </button>
+
+        </form>
+
+
+        {% if error %}
+
+        <div class="error">
+            {{ error }}
+        </div>
+
+        {% endif %}
+
+
+        {% if result %}
+
+        <div class="result">
+
+            <h2>Resume Information</h2>
+
+            <div class="info">
+
+                <p>
+                    <strong>Name:</strong>
+                    {{ result.name }}
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    {{ result.email }}
+                </p>
+
+                <p>
+                    <strong>Phone:</strong>
+                    {{ result.phone }}
+                </p>
+
+                <p>
+                    <strong>Education:</strong>
+                    {{ result.education | join(', ') }}
+                </p>
+
+                <p>
+                    <strong>Skills:</strong>
+                    {{ result.skills | join(', ') }}
+                </p>
+
+            </div>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</body>
+
+</html> 
