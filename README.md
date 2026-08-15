@@ -1,31 +1,43 @@
 # Automated Resume Parser
 
-An automated resume parsing web application built with Python and Flask. It extracts important candidate information such as name, email, phone number, skills, and education from PDF and DOCX resumes.
+An AI-powered web application that automatically extracts important information from resumes in PDF and DOCX formats.
 
 ## 🚀 Live Demo
 
-👉 [Try the Automated Resume Parser](YOUR_LIVE_RENDER_LINK)
+[Open Automated Resume Parser](https://automated-resume-parser-1.onrender.com)
 
 ## ✨ Features
 
 - Upload PDF and DOCX resumes
-- Automatically extract candidate information
-- Extract name, email, phone number, skills, and education
-- Store parsed resume data in SQLite database
-- Simple and responsive web interface
-- Built with Python and Flask
+- Extract candidate name
+- Extract email and phone number
+- Identify skills
+- Extract education details
+- Store parsed resume information
+- Simple and user-friendly web interface
 
 ## 🛠️ Technologies Used
 
 - Python
 - Flask
 - spaCy
-- SQLite
 - PDFPlumber
-- python-docx
+- Python-DOCX
+- SQLite
 - HTML
 - CSS
 
-## 📌 Project Status
+## 📂 Project Structure
 
-✅ Completed and deployed successfully.
+```text
+Automated_Resume_Parser/
+│
+├── app.py
+├── parser.py
+├── database.py
+├── requirements.txt
+├── templates/
+│   └── index.html
+├── static/
+│   └── style.css
+└── README.md
