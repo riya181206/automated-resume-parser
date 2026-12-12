@@ -41,3 +41,7 @@ Automated_Resume_Parser/
 ├── static/
 │   └── style.css
 └── README.md
+## Agensi AI Agent Skill
+
+This project is also packaged as an AI Agent Skill named **Resume Parser & Analyzer** on Agensi:
+[View Resume Parser & Analyzer on Agensi][https://agensi.io/](https://agensi.io/)...
